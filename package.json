@@ -1,7 +1,7 @@
 {
   "name": "dsh-peak-runner",
-  "version": "0.1.2",
-  "description": "DeepSeek 峰谷价感知的任务执行器：平价时段跑 deepseek-flash 任务批，峰价前挂定时任务推迟到下一个平价时段执行。",
+  "version": "0.1.3",
+  "description": "[DSH 0.3.0-rc.3 ✓] DeepSeek 峰谷价感知的任务执行器：平价时段跑 deepseek-flash 任务批，峰价前挂定时任务推迟到下一个平价时段执行。",
   "type": "module",
   "license": "MIT",
   "main": "lib/index.js",
@@ -30,7 +30,8 @@
         "0.2.0-rc.2": "compatible",
         "0.2.1-rc.2": "compatible",
         "0.2.2-rc.1": "compatible",
-        "0.3.0-rc.2": "compatible"
+        "0.3.0-rc.2": "compatible",
+        "0.3.0-rc.3": "compatible"
       }
     }
   },
